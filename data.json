@@ -1,8 +1,8 @@
 {
   "app": "Garažo scoreboardas",
   "version": "v3.0.2",
-  "generated_at": "2026-12-21T19:25:51Z",
-  "updated_local": "2026-12-21 21:25:51 EET",
+  "generated_at": "2026-12-21T19:30:21Z",
+  "updated_local": "2026-12-21 21:30:21 EET",
   "season_year": 2026,
   "track_id": 66,
   "title": "Rally Estonia / Vellavere",
@@ -333,10 +333,10 @@
     },
     {
       "rank": 26,
-      "nick": "Airinga",
-      "time": "4.01.392",
-      "gap_prev": "+19.02",
-      "gap_leader": "+1:04.2",
+      "nick": "MSprojects",
+      "time": "3.50.786",
+      "gap_prev": "+8.415",
+      "gap_leader": "+53.64",
       "condition": "DRY",
       "status": "OK",
       "memorialized": false,
@@ -345,6 +345,18 @@
     },
     {
       "rank": 27,
+      "nick": "Airinga",
+      "time": "4.01.392",
+      "gap_prev": "+10.61",
+      "gap_leader": "+1:04.2",
+      "condition": "DRY",
+      "status": "OK",
+      "memorialized": false,
+      "memorial_badge": "ATMINIMUI",
+      "total_time": ""
+    },
+    {
+      "rank": 28,
       "nick": "Rencius",
       "time": "4.07.807",
       "gap_prev": "+6.415",
@@ -356,7 +368,7 @@
       "total_time": ""
     },
     {
-      "rank": 28,
+      "rank": 29,
       "nick": "And_I",
       "time": "4.08.378",
       "gap_prev": "+0.571",
@@ -368,22 +380,10 @@
       "total_time": ""
     },
     {
-      "rank": 29,
-      "nick": "MSprojects",
-      "time": "4.10.616",
-      "gap_prev": "+2.238",
-      "gap_leader": "+1:13.5",
-      "condition": "DRY",
-      "status": "OK",
-      "memorialized": false,
-      "memorial_badge": "ATMINIMUI",
-      "total_time": ""
-    },
-    {
       "rank": 30,
       "nick": "Saiva",
       "time": "4.23.655",
-      "gap_prev": "+13.04",
+      "gap_prev": "+15.28",
       "gap_leader": "+1:26.5",
       "condition": "DRY",
       "status": "OK",
