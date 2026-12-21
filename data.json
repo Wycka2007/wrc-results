@@ -1,8 +1,8 @@
 {
   "app": "Garažo scoreboardas",
   "version": "v3.0.2",
-  "generated_at": "2026-12-21T21:05:23Z",
-  "updated_local": "2026-12-21 23:05:23 EET",
+  "generated_at": "2026-12-21T21:09:16Z",
+  "updated_local": "2026-12-21 23:09:16 EET",
   "season_year": 2026,
   "track_id": 66,
   "title": "Rally Estonia / Vellavere",
@@ -189,10 +189,10 @@
     },
     {
       "rank": 14,
-      "nick": "Maniac",
-      "time": "3.12.265",
-      "gap_prev": "+2.475",
-      "gap_leader": "+15.12",
+      "nick": "Marčius",
+      "time": "3.10.635",
+      "gap_prev": "+0.845",
+      "gap_leader": "+13.49",
       "condition": "DRY",
       "status": "OK",
       "memorialized": false,
@@ -201,6 +201,18 @@
     },
     {
       "rank": 15,
+      "nick": "Maniac",
+      "time": "3.12.265",
+      "gap_prev": "+1.630",
+      "gap_leader": "+15.12",
+      "condition": "DRY",
+      "status": "OK",
+      "memorialized": false,
+      "memorial_badge": "ATMINIMUI",
+      "total_time": ""
+    },
+    {
+      "rank": 16,
       "nick": "Artis",
       "time": "3.13.792",
       "gap_prev": "+1.527",
@@ -212,7 +224,7 @@
       "total_time": ""
     },
     {
-      "rank": 16,
+      "rank": 17,
       "nick": "Domas",
       "time": "3.14.555",
       "gap_prev": "+0.763",
@@ -224,7 +236,7 @@
       "total_time": ""
     },
     {
-      "rank": 17,
+      "rank": 18,
       "nick": "Matas",
       "time": "3.16.387",
       "gap_prev": "+1.832",
@@ -236,7 +248,7 @@
       "total_time": ""
     },
     {
-      "rank": 18,
+      "rank": 19,
       "nick": "Dovis",
       "time": "3.18.389",
       "gap_prev": "+2.002",
@@ -248,7 +260,7 @@
       "total_time": ""
     },
     {
-      "rank": 19,
+      "rank": 20,
       "nick": "MSprojects",
       "time": "3.19.229",
       "gap_prev": "+0.840",
@@ -260,7 +272,7 @@
       "total_time": ""
     },
     {
-      "rank": 20,
+      "rank": 21,
       "nick": "Saulius",
       "time": "3.20.515",
       "gap_prev": "+1.286",
@@ -272,7 +284,7 @@
       "total_time": ""
     },
     {
-      "rank": 21,
+      "rank": 22,
       "nick": "Alfa",
       "time": "3.21.048",
       "gap_prev": "+0.533",
@@ -284,7 +296,7 @@
       "total_time": ""
     },
     {
-      "rank": 22,
+      "rank": 23,
       "nick": "Linas",
       "time": "3.24.860",
       "gap_prev": "+3.812",
@@ -296,22 +308,10 @@
       "total_time": ""
     },
     {
-      "rank": 23,
-      "nick": "Marčius",
-      "time": "3.27.775",
-      "gap_prev": "+2.915",
-      "gap_leader": "+30.63",
-      "condition": "DRY",
-      "status": "OK",
-      "memorialized": false,
-      "memorial_badge": "ATMINIMUI",
-      "total_time": ""
-    },
-    {
       "rank": 24,
       "nick": "Žarnoldas",
       "time": "3.28.474",
-      "gap_prev": "+0.699",
+      "gap_prev": "+3.614",
       "gap_leader": "+31.32",
       "condition": "DRY",
       "status": "OK",
