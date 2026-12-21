@@ -1,8 +1,8 @@
 {
   "app": "Garažo scoreboardas",
   "version": "v3.0.2",
-  "generated_at": "2026-12-21T19:17:13Z",
-  "updated_local": "2026-12-21 21:17:13 EET",
+  "generated_at": "2026-12-21T19:21:54Z",
+  "updated_local": "2026-12-21 21:21:54 EET",
   "season_year": 2026,
   "track_id": 66,
   "title": "Rally Estonia / Vellavere",
@@ -13,8 +13,8 @@
   "condition": "DRY",
   "record_nick": "Vycka 1",
   "record_time": "2.57.149",
-  "ok_rows": 36,
-  "all_rows": 37,
+  "ok_rows": 37,
+  "all_rows": 38,
   "tournament_mode": false,
   "tournament_name": "",
   "seasonal": true,
@@ -417,10 +417,10 @@
     },
     {
       "rank": 33,
-      "nick": "Minde",
-      "time": "5.08.180",
-      "gap_prev": "+36.16",
-      "gap_leader": "+2:11.0",
+      "nick": "Marčius",
+      "time": "4.51.089",
+      "gap_prev": "+19.07",
+      "gap_leader": "+1:53.9",
       "condition": "DRY",
       "status": "OK",
       "memorialized": false,
@@ -429,6 +429,18 @@
     },
     {
       "rank": 34,
+      "nick": "Minde",
+      "time": "5.08.180",
+      "gap_prev": "+17.09",
+      "gap_leader": "+2:11.0",
+      "condition": "DRY",
+      "status": "OK",
+      "memorialized": false,
+      "memorial_badge": "ATMINIMUI",
+      "total_time": ""
+    },
+    {
+      "rank": 35,
       "nick": "Edga",
       "time": "5.12.506",
       "gap_prev": "+4.326",
@@ -440,7 +452,7 @@
       "total_time": ""
     },
     {
-      "rank": 35,
+      "rank": 36,
       "nick": "Čiaginas",
       "time": "5.59.679",
       "gap_prev": "+47.17",
@@ -452,7 +464,7 @@
       "total_time": ""
     },
     {
-      "rank": 36,
+      "rank": 37,
       "nick": "Bebras666",
       "time": "6.10.324",
       "gap_prev": "+10.64",
