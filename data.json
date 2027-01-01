@@ -1,8 +1,8 @@
 {
   "app": "Garažo scoreboardas",
   "version": "v3.0.2",
-  "generated_at": "2027-01-01T07:59:38Z",
-  "updated_local": "2027-01-01 09:59:38 EET",
+  "generated_at": "2027-01-01T08:05:09Z",
+  "updated_local": "2027-01-01 10:05:09 EET",
   "season_year": 2027,
   "track_id": 262,
   "title": "Rally Estonia / Nupli",
@@ -12,7 +12,7 @@
   "car_class": "Rally2",
   "condition": "DRY",
   "record_nick": "Mantviniukas",
-  "record_time": "5.23.540",
+  "record_time": "4.45.696",
   "ok_rows": 1,
   "all_rows": 1,
   "tournament_mode": false,
@@ -22,7 +22,7 @@
     {
       "rank": 1,
       "nick": "Mantviniukas",
-      "time": "5.23.540",
+      "time": "4.45.696",
       "gap_prev": "—",
       "gap_leader": "—",
       "condition": "DRY",
